@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="HGSpot Suite" parallel="false">
+    <test name="UI tests">
+        <classes>
+            <class name="hr.hgspot.tests.HomeSmokeTest"/>
+            <class name="hr.hgspot.tests.SearchTest"/>
+            <class name="hr.hgspot.tests.SearchNavigationTest"/>
+            <class name="hr.hgspot.tests.AddToCartTest"/>
+            <class name="hr.hgspot.tests.OpenCartTest"/>
+        </classes>
+
+    </test>
+</suite>
